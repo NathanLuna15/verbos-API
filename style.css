@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Mono&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #0f1117;
+  min-height: 100vh;
+  min-width: 100vw;
+  padding: 2rem;
+  color: #e8e8f0;
+  width: 120vh;
+  display: flex ;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0, auto;
+
+}
+
+/* ── Header ── */
+header {
+  margin-bottom: 2rem;
+}
+
+.slogan p {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #5f6b8a;
+  margin-bottom: 4px;
+}
+
+h1 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #e8e8f0;
+  letter-spacing: -0.5px;
+}
+
+section {
+  background: #181c27;
+  border: 0.5px solid #2a2f42;
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.campos-de-texto {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.enputs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.campos-de-texto input {
+  background: #0f1117;
+  border: 0.5px solid #2a2f42;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  color: #e8e8f0;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+.campos-de-texto input::placeholder {
+  color: #3e4660;
+  font-size: 13px;
+}
+
+.campos-de-texto input:focus {
+  border-color: #6ee7b7;
+}
+
+button {
+  background: #6ee7b7;
+  color: #0a1a13;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: #4fd4a0;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.informacoes {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 560px;
+}
+
+thead tr {
+  border-bottom: 0.5px solid #2a2f42;
+}
+
+th {
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #5f6b8a;
+  white-space: nowrap;
+}
+
+td {
+  padding: 11px 14px;
+  color: #c8cee0;
+  border-bottom: 0.5px solid #1e2234;
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+}
+
+tbody tr:hover td {
+  background: #1e2234;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.main {
+    width: 70%;
+}
